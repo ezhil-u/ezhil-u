@@ -8,7 +8,7 @@ Chennai, Tamil Nadu, India · Lead Technologist / Senior Software Engineering Ro
 - **LeetCode:** [leetcode.com/u/ezhil-u](https://leetcode.com/u/ezhil-u/)
 - **Product Lab:** [ezsnapps.in](https://ezsnapps.in)
 - **Email:** [nec0914014@gmail.com](mailto:nec0914014@gmail.com)
-- **Phone / WhatsApp:** [Call](tel:+918489520653)
+- **Phone / WhatsApp:** [Call](+918489520653)
 
 ---
 

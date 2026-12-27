@@ -1,0 +1,24 @@
+# Ezhilarasan Udayakumar
+
+**Lead Technologist · Fintech, AI/ML & Full-Stack Systems (10 Years)**  
+Chennai, Tamil Nadu, India · Open to Lead / Staff / Senior Engineering Roles
+
+- **LinkedIn:** [linkedin.com/in/ezhil-u](https://www.linkedin.com/in/ezhil-u/)
+- **LeetCode:** [leetcode.com/u/ezhil-u](https://leetcode.com/u/ezhil-u/)
+- **Product Lab:** [ezsnapps.in](https://ezsnapps.in)
+- **Email:** [nec0914014@gmail.com](mailto:nec0914014@gmail.com)
+- **Phone / WhatsApp:** +91 8489520653
+
+---
+
+## Career Highlights
+- **10 years** in fintech engineering (`toCode.ai`, Jan 2017 – Present) — progressed from Full Stack Developer to **Lead Technologist**
+- **600,000+ banking customers** onboarded via **Digid** (Video KYC & Digital Onboarding) with **99.9% AWS uptime** and **~30%** estimated fraud reduction
+
+## Technical Stack
+- **Backend & Systems:** Python, FastAPI, Django, Flask, SQLModel, PHP, CodeIgniter, Go, Rust
+- **Frontend & Mobile:** Vue.js, Angular, Ionic, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS
+- **AI/ML & Vision:** OpenCV, PyTorch, TensorFlow, MTCNN, YOLOv5, CycleGAN, MMOCR, DocTR, SentenceTransformers
+- **Cloud, Data & Security:** AWS (EC2, Load Balancer), NGINX, GCP, Docker, CI/CD, PostgreSQL, MySQL, Oracle, MongoDB, Redis, Celery, LDAP, 2FA, JWT, RBAC
+
+---

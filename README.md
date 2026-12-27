@@ -1,7 +1,7 @@
 # Ezhilarasan Udayakumar
 
 **Lead Technologist · Fintech, AI/ML & Full-Stack Systems (10 Years)**  
-Chennai, Tamil Nadu, India · Open to Lead / Staff / Senior Engineering Roles
+Chennai, Tamil Nadu, India · Lead Technologist / Senior Software Engineering Roles
 
 - **Portfolio:** [ezhil-u.github.io](https://ezhil-u.github.io/)
 - **LinkedIn:** [linkedin.com/in/ezhil-u](https://www.linkedin.com/in/ezhil-u/)

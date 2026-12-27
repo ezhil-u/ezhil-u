@@ -3,6 +3,7 @@
 **Lead Technologist · Fintech, AI/ML & Full-Stack Systems (10 Years)**  
 Chennai, Tamil Nadu, India · Open to Lead / Staff / Senior Engineering Roles
 
+- **Portfolio:** [ezhil-u.github.io](https://ezhil-u.github.io/)
 - **LinkedIn:** [linkedin.com/in/ezhil-u](https://www.linkedin.com/in/ezhil-u/)
 - **LeetCode:** [leetcode.com/u/ezhil-u](https://leetcode.com/u/ezhil-u/)
 - **Product Lab:** [ezsnapps.in](https://ezsnapps.in)

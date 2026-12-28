@@ -4,7 +4,7 @@ Chennai, Tamil Nadu, India · Lead Technologist / Senior Software Engineering Ro
 [Portfolio](https://ezhil-u.github.io/) · [LinkedIn](https://www.linkedin.com/in/ezhil-u/) · [LeetCode](https://leetcode.com/u/ezhil-u/) · [ezsnapps.in](https://ezsnapps.in/) · [nec0914014@gmail.com](mailto:nec0914014@gmail.com) · [+91 8489520653](tel:+918489520653)
 
 ### Career Highlights
-- **10 years** in fintech engineering (**TOCODE TECHNOLOGIES PRIVATE LIMITED**, Jan 2017 – Present) — progressed from Full Stack Developer to **Lead Technologist**
+- **10 years** in fintech engineering (`toCode.ai`, Jan 2017 – Present) — progressed from Full Stack Developer to **Lead Technologist**
 - **600,000+ banking customers** onboarded via [**Digid**](https://digid.ai/) (Video KYC & Digital Onboarding) with **99.9% AWS uptime** and **~30%** est. fraud reduction · SME finance suite [**Accountable**](https://www.getaccountable.ae/)
 
 ### Technical Stack

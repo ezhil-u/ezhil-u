@@ -1,5 +1,5 @@
 # Ezhilarasan Udayakumar
-**Lead Technologist · Fintech, AI/ML & Full-Stack Systems (10 Years)**  
+**Lead Technologist · Fintech, Backend & Full-Stack Systems (10 Years)**  
 Chennai, Tamil Nadu, India · Lead Technologist / Senior Software Engineering Roles  
 [Portfolio](https://ezhil-u.github.io/) · [LinkedIn](https://www.linkedin.com/in/ezhil-u/) · [LeetCode](https://leetcode.com/u/ezhil-u/) · [ezsnapps.in](https://ezsnapps.in/) · [nec0914014@gmail.com](mailto:nec0914014@gmail.com) · +91 8489520653
 
@@ -10,7 +10,7 @@ Chennai, Tamil Nadu, India · Lead Technologist / Senior Software Engineering Ro
 ### Technical Stack
 - **Backend:** Python, FastAPI, Django, Flask, SQLModel, PHP, CodeIgniter, Go, Rust
 - **Frontend & Mobile:** Vue.js, Angular, Ionic, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS
-- **AI/ML & Vision:** OpenCV, PyTorch, TensorFlow, MTCNN, YOLOv5, CycleGAN, MMOCR, DocTR, SentenceTransformers
+- **Applied OCR & ML Integration:** OpenCV, MMOCR, DocTR, MTCNN, YOLOv5, CycleGAN, SentenceTransformers, PyTorch, TensorFlow, Camelot (library & model integration)
 - **Cloud, Data & Security:** AWS, NGINX, GCP, Docker, CI/CD, PostgreSQL, MySQL, Oracle, MongoDB, Redis, Celery, LDAP, 2FA, JWT, RBAC
 
 ### My Future Products — [ezsnapps.in](https://ezsnapps.in/)

@@ -10,7 +10,7 @@ Chennai, Tamil Nadu, India · Lead Technologist / Senior Software Engineering Ro
 ### Technical Stack
 - **Backend:** Python, FastAPI, Django, Flask, SQLModel, PHP, CodeIgniter, Go, Rust
 - **Frontend & Mobile:** Vue.js, Angular, Ionic, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS
-- **Applied OCR & ML Integration:** OpenCV, MMOCR, DocTR, MTCNN, YOLOv5, CycleGAN, SentenceTransformers, PyTorch, TensorFlow, Camelot (library & model integration)
+- **Applied OCR & Verification:** DocTR, Surya OCR, MMOCR, MTCNN (face match), MediaPipe (hand-gesture OTP), OpenCV, Camelot (library integration)
 - **Cloud, Data & Security:** AWS, NGINX, GCP, Docker, CI/CD, PostgreSQL, MySQL, Oracle, MongoDB, Redis, Celery, LDAP, 2FA, JWT, RBAC
 
 ### My Future Products — [ezsnapps.in](https://ezsnapps.in/)

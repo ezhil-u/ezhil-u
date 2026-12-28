@@ -1,7 +1,7 @@
 # Ezhilarasan Udayakumar
 **Lead Technologist · Fintech, Backend & Full-Stack Systems (10 Years)**  
 Chennai, Tamil Nadu, India · Lead Technologist / Senior Software Engineering Roles  
-[Portfolio](https://ezhil-u.github.io/) · [LinkedIn](https://www.linkedin.com/in/ezhil-u/) · [ezsnapps.in](https://ezsnapps.in/) · [nec0914014@gmail.com](mailto:nec0914014@gmail.com) · +91 8489520653
+[Portfolio](https://ezhil-u.github.io/) · [LinkedIn](https://www.linkedin.com/in/ezhil-u/) · [LeetCode](https://leetcode.com/u/ezhil-u/) · [ezsnapps.in](https://ezsnapps.in/) · [nec0914014@gmail.com](mailto:nec0914014@gmail.com) · [+91 8489520653](tel:+918489520653)
 
 ### Career Highlights
 - **10 years** in fintech engineering (**TOCODE TECHNOLOGIES PRIVATE LIMITED**, Jan 2017 – Present) — progressed from Full Stack Developer to **Lead Technologist**
